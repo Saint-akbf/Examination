@@ -1,0 +1,11 @@
+Model Information:
+* title:	Curved Sofa
+* source:	https://sketchfab.com/3d-models/curved-sofa-059824d177a04f13b97eba22b16684e7
+* author:	Skull9487 (https://sketchfab.com/Skull9487)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Curved Sofa" (https://sketchfab.com/3d-models/curved-sofa-059824d177a04f13b97eba22b16684e7) by Skull9487 (https://sketchfab.com/Skull9487) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
